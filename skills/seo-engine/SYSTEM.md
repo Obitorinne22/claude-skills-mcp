@@ -24,6 +24,7 @@ context:
   project: {url, niche, geo, language, business_model, goals, stage}
   engines: [google|yandex|bing|ai]
   data_available: {gsc, ga, ywm, crawl, keyword_tool, backlink_tool, none}
+  tool_access: {shell_network, web_fetch, user_browser, search_panels}
   constraints: {budget, dev_access, cms, deadlines, legal}
   findings: [{id, claim, evidence, source, confidence: high|med|low, type: fact|hypothesis}]
   decisions: [{id, what, why, alternatives_rejected}]
